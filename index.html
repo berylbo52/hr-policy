@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="공무원 인사교류 활성화 및 채용제도 개선 관련 행정안전부 보도자료를 시민이 쉽게 읽을 수 있도록 정리한 페이지" />
+  <title>인사교류 활성화 및 채용제도 개선 | 행정안전부 보도자료</title>
+  <style>
+    :root {
+      --bg: #f5f7fa;
+      --surface: #ffffff;
+      --text: #1f2937;
+      --muted: #667085;
+      --primary: #0b57a4;
+      --primary-soft: #eaf3fb;
+      --accent: #0f766e;
+      --accent-soft: #e8f6f3;
+      --line: #d9e1ea;
+      --quote: #f8fafc;
+      --shadow: 0 8px 28px rgba(15, 23, 42, 0.08);
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: "Pretendard", "Noto Sans KR", "Malgun Gothic", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.75;
+      word-break: keep-all;
+    }
+
+    a { color: inherit; }
+
+    .wrap {
+      width: min(1040px, calc(100% - 32px));
+      margin: 0 auto;
+    }
+
+    header.hero {
+      background: linear-gradient(135deg, #0b57a4 0%, #164e63 100%);
+      color: #fff;
+      padding: 56px 0 42px;
+    }
+
+    .eyebrow {
+      display: inline-block;
+      margin-bottom: 14px;
+      padding: 6px 12px;
+      border: 1px solid rgba(255,255,255,.32);
+      border-radius: 999px;
+      font-size: 0.9rem;
+      font-weight: 700;
+      background: rgba(255,255,255,.1);
+    }
+
+    h1 {
+      margin: 0;
+      max-width: 900px;
+      font-size: clamp(2rem, 5vw, 3.25rem);
+      line-height: 1.25;
+      letter-spacing: -0.03em;
+    }
+
+    .hero p {
+      margin: 18px 0 0;
+      max-width: 860px;
+      color: rgba(255,255,255,.88);
+      font-size: 1.04rem;
+    }
+
+    .summary-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+      margin-top: 28px;
+    }
+
+    .summary-card {
+      padding: 18px;
+      border-radius: 16px;
+      background: rgba(255,255,255,.12);
+      border: 1px solid rgba(255,255,255,.18);
+      backdrop-filter: blur(4px);
+    }
+
+    .summary-card strong {
+      display: block;
+      font-size: 1.08rem;
+      margin-bottom: 4px;
+    }
+
+    main { padding: 34px 0 56px; }
+
+    .lead,
+    .section,
+    .schedule,
+    .minister,
+    .contact {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      box-shadow: var(--shadow);
+    }
+
+    .lead {
+      padding: 28px;
+      margin-bottom: 22px;
+    }
+
+    .lead p { margin: 0 0 12px; }
+    .lead p:last-child { margin-bottom: 0; }
+
+    .section {
+      padding: 30px;
+      margin: 22px 0;
+    }
+
+    .section-head {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 8px;
+    }
+
+    .num {
+      display: inline-grid;
+      place-items: center;
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      background: var(--primary-soft);
+      color: var(--primary);
+      font-weight: 800;
+      flex: 0 0 auto;
+    }
+
+    h2 {
+      margin: 0;
+      font-size: 1.55rem;
+      letter-spacing: -0.02em;
+    }
+
+    .section-intro {
+      margin: 4px 0 18px;
+      color: var(--muted);
+    }
+
+    ul {
+      margin: 0;
+      padding-left: 1.35rem;
+    }
+
+    li { margin: 13px 0; }
+
+    li strong { color: var(--primary); }
+
+    .section.recruit li strong { color: var(--accent); }
+
+    .highlight {
+      display: inline-block;
+      padding: 2px 8px;
+      border-radius: 8px;
+      font-weight: 800;
+      background: #fff2cc;
+      color: #7a4a00;
+    }
+
+    .schedule {
+      padding: 28px;
+      margin: 22px 0;
+    }
+
+    .schedule h2 { margin-bottom: 12px; }
+    .schedule p { margin: 0; }
+
+    .minister {
+      padding: 30px;
+      margin: 22px 0;
+      border-left: 6px solid var(--primary);
+    }
+
+    .minister h2 { margin-bottom: 14px; }
+
+    blockquote {
+      margin: 0;
+      padding: 22px 24px;
+      background: var(--quote);
+      border-radius: 14px;
+      font-size: 1.08rem;
+      font-weight: 600;
+      color: #263445;
+    }
+
+    blockquote footer {
+      margin-top: 12px;
+      color: var(--muted);
+      font-size: .95rem;
+      font-weight: 700;
+    }
+
+    .contact {
+      padding: 20px 24px;
+      color: var(--muted);
+      font-size: .95rem;
+    }
+
+    .contact strong { color: var(--text); }
+
+    .page-footer {
+      text-align: center;
+      padding: 0 16px 38px;
+      color: var(--muted);
+      font-size: .88rem;
+    }
+
+    @media (max-width: 760px) {
+      header.hero { padding-top: 38px; }
+      .summary-grid { grid-template-columns: 1fr; }
+      .lead, .section, .schedule, .minister { padding: 22px; }
+      .section-head { align-items: flex-start; }
+      body { line-height: 1.68; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      * { scroll-behavior: auto !important; }
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap">
+      <span class="eyebrow">행정안전부 보도자료 · 지방인사제도과</span>
+      <h1>공무원 인사교류 활성화 및 채용제도 개선 입법예고</h1>
+      <p>중앙부처·지방정부·민간기업 간 인사교류를 활성화하고, 지방공무원 채용제도를 개선하기 위한 개정안의 핵심 내용을 시민 눈높이에 맞춰 정리했습니다.</p>
+
+      <div class="summary-grid" aria-label="핵심 요약">
+        <div class="summary-card">
+          <strong>승진 소요 연수 단축</strong>
+          핵심 인사교류 직위·민간기업 전담공무원은 최대 1년 감면
+        </div>
+        <div class="summary-card">
+          <strong>우수 근무자 보상 강화</strong>
+          1년 이상 우수 근무자 특별승진 기회 및 평가·성과급 보장
+        </div>
+        <div class="summary-card">
+          <strong>2027년 8급 한국사 변경</strong>
+          한국사능력검정시험 3급 이상으로 대체
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="lead" aria-labelledby="overview-title">
+      <h2 id="overview-title">무엇이 달라지나요?</h2>
+      <p>행정안전부는 ‘프로젝트 기반 인사교류’ 활성화를 위해 교류 참여자에 대한 인사 혜택을 강화하는 「지방공무원 임용령」·「지방공무원 평정규칙」 개정안을 입법예고했습니다.</p>
+      <p>핵심 인사교류 직위 근무자와 민간기업 전담공무원에게 실질적인 인센티브를 제공하고, 지방공무원 공채·경력경쟁 채용제도도 함께 개선하는 내용입니다.</p>
+    </section>
+
+    <section class="section" aria-labelledby="exchange-title">
+      <div class="section-head">
+        <span class="num" aria-hidden="true">1</span>
+        <h2 id="exchange-title">인사인센티브</h2>
+      </div>
+      <p class="section-intro">교류 공무원에게 보다 확실한 승진·평가 보상체계를 마련합니다.</p>
+      <ul>
+        <li><strong>승진 소요 연수 단축:</strong> 핵심 인사교류 직위 또는 민간기업 전담공무원으로 근무하면, 해당 교류 기간의 절반을 <span class="highlight">최대 1년</span> 범위에서 승진 소요 연수에서 감면합니다.</li>
+        <li><strong>특별승진 기회 부여:</strong> 해당 직위에서 <span class="highlight">1년 이상</span> 근무하며 우수한 성과를 낸 공무원에게 특별승진 기회를 부여합니다.</li>
+        <li><strong>대우공무원 혜택 확대:</strong> 기존 인사교류자에게 적용되던 ‘대우공무원 산정 시 교류 기간 경력 100% 단축’ 혜택을 민간기업 전담공무원에게도 확대합니다.</li>
+        <li><strong>평가·성과급 보장:</strong> 인사교류자는 별도 평정 단위로 평가해 근무성적은 최소 <span class="highlight">‘우’ 등급</span>, 성과급은 최소 <span class="highlight">‘A’ 등급</span>을 보장받습니다. 최상위 등급 우수 성과자에게는 특별성과가산금 지급 근거도 마련합니다.</li>
+      </ul>
+    </section>
+
+    <section class="section recruit" aria-labelledby="recruit-title">
+      <div class="section-head">
+        <span class="num" aria-hidden="true">2</span>
+        <h2 id="recruit-title">채용제도 개선</h2>
+      </div>
+      <p class="section-intro">수험생 부담을 낮추고 우수 인재의 공직 진입 기회를 넓힙니다.</p>
+      <ul>
+        <li><strong>8급 한국사 과목 대체:</strong> 2027년부터 8급 공채 한국사 과목을 9급과 동일하게 <span class="highlight">한국사능력검정시험 3급 이상</span>으로 대체합니다.</li>
+        <li><strong>경력 단축 및 직급 확대:</strong> 최신 경력 반영이 중요한 특정 분야 경력경쟁채용시험은 필요한 경력을 1년 범위 내에서 단축할 수 있도록 하고, 우수 인재 추천채용제 대상 직급을 현행 8급 이하에서 <span class="highlight">7급까지</span> 확대합니다.</li>
+        <li><strong>취약 청년 공직 진출 지원:</strong> 9급 공채 저소득층 구분모집 대상에 ‘자립준비청년’과 ‘보호기간 연장청년’을 추가하고, 기초생활수급자·한부모가족 지원 대상자의 자격 유지 요건을 2년 이상에서 <span class="highlight">1년</span>으로 완화합니다.</li>
+      </ul>
+    </section>
+
+    <section class="schedule" aria-labelledby="schedule-title">
+      <h2 id="schedule-title">시행 일정</h2>
+      <p>개정안은 <strong>2026년 5월 11일부터 6월 10일까지</strong> 입법예고되며, 이후 규제심사와 법제처 심사를 거쳐 <strong>2026년 하반기 중 공포·시행 예정</strong>입니다.</p>
+    </section>
+
+    <section class="minister" aria-labelledby="minister-title">
+      <h2 id="minister-title">윤호중 행정안전부 장관 발언</h2>
+      <blockquote>
+        “이번 조치는 프로젝트 기반 인사교류를 통해 대규모 국책사업 등에 참여하는 공무원에게 파격적인 인센티브를 부여해 보다 성공적인 사업 추진을 돕기 위한 것”이라며, “앞으로도 공직사회의 개방성을 확대하고 활력을 제고할 수 있도록 지방인사제도를 적극적으로 개선해 나가겠다.”
+        <footer>— 윤호중 행정안전부 장관</footer>
+      </blockquote>
+    </section>
+
+    <div class="contact">
+      <strong>담당:</strong> 지방인사제도과 김정민 · 044-205-3347
+    </div>
+  </main>
+
+  <footer class="page-footer">
+    본 페이지는 첨부된 행정안전부 보도자료 내용을 시민이 쉽게 읽을 수 있도록 재구성했습니다.
+  </footer>
+</body>
+</html>
